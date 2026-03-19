@@ -1,0 +1,19 @@
+<CiscoIPPhoneMenu>
+  <Title>Menu</Title>
+  <Prompt>Select an option</Prompt>
+
+  <MenuItem>
+    <Name>Info</Name>
+    <URL>https://Primeluke12.github.io/cisco-phone-app/info.xml</URL>
+  </MenuItem>
+
+  <MenuItem>
+    <Name>Contacts</Name>
+    <URL>https://Primeluke12.github.io/cisco-phone-app/contacts.xml</URL>
+  </MenuItem>
+
+  <MenuItem>
+    <Name>Weather</Name>
+    <URL>https://Primeluke12.github.io/cisco-phone-app/weather.xml</URL>
+  </MenuItem>
+</CiscoIPPhoneMenu>

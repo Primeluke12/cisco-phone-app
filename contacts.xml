@@ -1,0 +1,19 @@
+<CiscoIPPhoneDirectory>
+  <Title>Contacts</Title>
+  <Prompt>Select a contact</Prompt>
+
+  <DirectoryEntry>
+    <Name>My Cell</Name>
+    <Telephone>+15628819999</Telephone>
+  </DirectoryEntry>
+
+  <DirectoryEntry>
+    <Name>Voicemail</Name>
+    <Telephone>*97</Telephone>
+  </DirectoryEntry>
+
+  <DirectoryEntry>
+    <Name>Echo Test</Name>
+    <Telephone>4443</Telephone>
+  </DirectoryEntry>
+</CiscoIPPhoneDirectory>
